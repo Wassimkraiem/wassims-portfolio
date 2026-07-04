@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wassim Kraiem - AI Engineer</title>
+    <meta name="description" content="Portfolio of Wassim Kraiem, an AI Engineer specializing in LLMs, RAG, and Agentic AI systems.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Canvas for neural network background -->
+    <canvas id="neural-canvas"></canvas>
+    <div class="bg-overlay"></div>
+
+    <header id="navbar">
+        <div class="nav-container">
+            <div class="logo">Wassim<span class="highlight">.AI</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm Wassim Kraiem</p>
+                <h1 class="glitch" data-text="AI Engineer">AI Engineer</h1>
+                <p class="dynamic-role">Specializing in <span class="typing-text">Agentic Systems, LLMs & RAG</span><span class="cursor">_</span></p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="https://github.com/Wassimkraiem" target="_blank" class="btn btn-icon"><i class="ph ph-github-logo"></i> GitHub</a>
+                    <a href="https://linkedin.com/in/kraiemwassim-0b19b5239" target="_blank" class="btn btn-icon"><i class="ph ph-linkedin-logo"></i> LinkedIn</a>
+                </div>
+                
+                <div class="floating-chips">
+                    <div class="chip chip-1"><i class="ph ph-brain"></i> Agentic AI</div>
+                    <div class="chip chip-2"><i class="ph ph-database"></i> Vector Search</div>
+                    <div class="chip chip-3"><i class="ph ph-code"></i> Python</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Interactive AI Terminal -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Interactive <span class="highlight">Agent</span></h2>
+                    <p>Ask anything about my experience, skills, or projects.</p>
+                </div>
+                
+                <div class="terminal-container glass-card">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="terminal-title">wassim_agent.sh</div>
+                    </div>
+                    <div class="terminal-body" id="chat-window">
+                        <div class="message system">
+                            <i class="ph ph-robot"></i>
+                            <p>System initialized. Welcome to Wassim's AI Portfolio. I am his digital twin. How can I help you today?</p>
+                        </div>
+                        <!-- Messages will be appended here -->
+                    </div>
+                    <div class="terminal-suggestions">
+                        <button class="suggestion-chip" onclick="sendSuggestion('What is your experience?')">Experience</button>
+                        <button class="suggestion-chip" onclick="sendSuggestion('Show me your projects')">Projects</button>
+                        <button class="suggestion-chip" onclick="sendSuggestion('What are your top skills?')">Skills</button>
+                        <button class="suggestion-chip" onclick="sendSuggestion('Contact details')">Contact</button>
+                    </div>
+                    <div class="terminal-input">
+                        <span class="prompt-symbol">❯</span>
+                        <input type="text" id="chat-input" placeholder="Type your question..." autocomplete="off">
+                        <button id="send-btn"><i class="ph ph-paper-plane-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Technical <span class="highlight">Skills</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-brain"></i></div>
+                        <h3>AI / GenAI</h3>
+                        <p>LLMs, RAG, Agentic AI, Prompt Engineering, Semantic Search, NLP, Embeddings</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-cube"></i></div>
+                        <h3>Frameworks & Tools</h3>
+                        <p>LangChain, LangGraph, LangSmith, OpenAI API, Claude API, Cursor</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-database"></i></div>
+                        <h3>Data & Search</h3>
+                        <p>Qdrant, Cohere Reranking, OpenSearch, DynamoDB, PostgreSQL, MongoDB</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-terminal-window"></i></div>
+                        <h3>Languages & Backend</h3>
+                        <p>Python, JavaScript, TypeScript, FastAPI, Flask, Celery, Redis, REST APIs</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-cloud-check"></i></div>
+                        <h3>MLOps & Cloud</h3>
+                        <p>Docker, AWS (EC2, S3, ECS), GitHub Actions, CI/CD</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <div class="skill-icon"><i class="ph ph-credit-card"></i></div>
+                        <h3>Payments</h3>
+                        <p>Stripe, LemonSqueezy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Professional <span class="highlight">Experience</span></h2>
+                </div>
+                <div class="timeline">
+                    <!-- BVIRAL -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>AI Engineer <span class="company">@ BVIRAL (US)</span></h3>
+                                <span class="date">Oct 2025 – Present</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Built an LLM-powered licensing chatbot with vector retrieval and conversational response generation, automating contract analysis.</li>
+                                <li>Engineered a contract risk analysis agent using LangChain + OpenAI for document retrieval and structured output.</li>
+                                <li>Optimized critical production AI systems; improved query performance and resolved high-impact production bugs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- INSTACODIN -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>AI Engineer <span class="company">@ INSTACODIN (BVIRAL)</span></h3>
+                                <span class="date">Jan 2026 – Jun 2026</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Architected a production RAG-powered video research agent using FastAPI, Qdrant vector search, OpenAI, and LangGraph ReAct agents.</li>
+                                <li>Designed agentic pipelines for multi-step intent decomposition, surfacing video assets with sub-second latency.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Kachabiti -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>AI Engineer <span class="company">@ Kachabiti</span></h3>
+                                <span class="date">2025</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Developed an end-to-end customer support chatbot using LangChain, FastAPI, and hybrid RAG with LangSmith A/B testing.</li>
+                                <li>Implemented conversational memory management and multi-turn dialogue handling.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Backend Intern -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>Backend Engineer Intern <span class="company">@ INSTACODIN</span></h3>
+                                <span class="date">Aug 2024 – Nov 2024</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Built a scalable video metadata search API using Flask, DynamoDB, and OpenSearch; containerized with Docker.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key AI Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Key AI <span class="highlight">Projects</span></h2>
+                </div>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="agentic">Agentic AI</button>
+                    <button class="filter-btn" data-filter="rag">RAG</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-category="agentic rag">
+                        <div class="project-content">
+                            <h3>Contract Risk Analysis Agent</h3>
+                            <div class="project-tech">
+                                <span>Python</span><span>LangChain</span><span>LangGraph</span><span>OpenAI</span><span>Qdrant</span>
+                            </div>
+                            <p>Agentic system that ingests legal contracts, performs clause-level risk scoring using LLM reasoning, and generates structured risk reports — automating contract due diligence for BVIRAL's licensing operations.</p>
+                            <a href="#" class="project-link">View Architecture <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-category="agentic rag backend">
+                        <div class="project-content">
+                            <h3>Video Research Agent</h3>
+                            <div class="project-tech">
+                                <span>FastAPI</span><span>LangGraph</span><span>Qdrant</span><span>OpenAI</span><span>RAG</span>
+                            </div>
+                            <p>Multi-step ReAct agent that interprets natural language queries, decomposes search intent, and retrieves ranked video assets via semantic + filter-aware vector search over BVIRAL's catalogue.</p>
+                            <a href="#" class="project-link">View Architecture <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-category="rag">
+                        <div class="project-content">
+                            <h3>Customer Support AI Agent</h3>
+                            <div class="project-tech">
+                                <span>LangChain</span><span>FastAPI</span><span>Qdrant</span><span>Cohere</span><span>LangSmith</span>
+                            </div>
+                            <p>Production customer support chatbot with hybrid RAG (BM25 + vector search + Cohere reranking), conversational memory, multi-turn context handling, and LangSmith-backed prompt A/B testing.</p>
+                            <a href="#" class="project-link">View Architecture <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="education glass-card">
+                        <h3><i class="ph ph-graduation-cap"></i> Education</h3>
+                        <div class="edu-item">
+                            <h4>Software Engineering</h4>
+                            <p class="school">ISSAT Sousse, Tunisia</p>
+                            <span class="date">2021 – Present</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info glass-card">
+                        <h3>Let's Connect</h3>
+                        <p>I'm currently open for new opportunities. Feel free to reach out.</p>
+                        
+                        <div class="contact-links">
+                            <button class="copy-item" onclick="copyToClipboard('Kraiemwassim1@gmail.com')">
+                                <i class="ph ph-envelope-simple"></i> Kraiemwassim1@gmail.com
+                            </button>
+                            <button class="copy-item" onclick="copyToClipboard('+216 54 989 097')">
+                                <i class="ph ph-phone"></i> +216 54 989 097
+                            </button>
+                            <a href="https://linkedin.com/in/kraiemwassim-0b19b5239" target="_blank" class="social-link">
+                                <i class="ph ph-linkedin-logo"></i> LinkedIn Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Wassim Kraiem. Built with <i class="ph ph-heart highlight"></i> & AI.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Copy -->
+    <div id="toast" class="toast">Copied to clipboard!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
